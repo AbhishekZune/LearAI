@@ -1,0 +1,18 @@
+{
+  "tenantmode": "dedicated",
+  "sburl": "https://internal-xsuaa.authentication.eu10.hana.ondemand.com",
+  "subaccountid": "1abd0b17-8ffe-4770-9cd7-bd025b13c9a2",
+  "credential-type": "binding-secret",
+  "clientid": "sb-Warehouse-copilot-NewVersion-xsuaa!t412770",
+  "xsappname": "Warehouse-copilot-NewVersion-xsuaa!t412770",
+  "clientsecret": "c8d841b2-d641-4764-9978-1c595f4855e1$3x5cU9LYQYeh5YjuUPpxx0fIHMaLodfRvOrCU2a6O74=",
+  "serviceInstanceId": "a76c9809-8e29-4792-98ca-546fe78392ff",
+  "url": "https://accenture-genai-demonstration-p2hgdu65.authentication.eu10.hana.ondemand.com",
+  "uaadomain": "authentication.eu10.hana.ondemand.com",
+  "verificationkey": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvz7TjAHUKX3H3TjW4FtF\nwY7OAZmozG7vMLygxnSBxqVGKoR2XXEuWJ8ArsJnzXIrA5Ae+JZzGFmiVIqGjLgR\nJnTMFnxMxeXWUchPxKjNhLC5gmAaf4vhXnX7+HW+4HWsGPskNKQINOrzGHGtqVtM\np54hCB8GgSoBCEPqq1FRBngxnowcoj3ANpEnsvlHdAZYsx+mavQr/EY7GJMQustd\nisSzbZHOBuXIrX+d/5QoWl0IDG9rytN4wQQWYonKVuroPk/b36G0ne0Qas4FDxbD\nTpiZG7BRFTYgqDHoUqlxwdApHJbIzJCzo5T9N7MZTioPQAum+mky0/becAO+vHo2\nwwIDAQAB\n-----END PUBLIC KEY-----",
+  "apiurl": "https://api.authentication.eu10.hana.ondemand.com",
+  "identityzone": "accenture-genai-demonstration-p2hgdu65",
+  "identityzoneid": "1abd0b17-8ffe-4770-9cd7-bd025b13c9a2",
+  "tenantid": "1abd0b17-8ffe-4770-9cd7-bd025b13c9a2",
+  "zoneid": "1abd0b17-8ffe-4770-9cd7-bd025b13c9a2"
+}

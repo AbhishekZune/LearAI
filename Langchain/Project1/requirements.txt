@@ -1,0 +1,12 @@
+python-dotenv
+transformers
+langchain
+langgraph
+langchain-core
+langchain-community
+langchain-huggingface
+langchain-groq
+arxiv
+wikipedia
+pydantic
+nltk

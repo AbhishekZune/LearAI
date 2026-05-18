@@ -1,0 +1,29 @@
+{
+  "server": {
+    "name": "sap-onprem-odata-mcp",
+    "version": "1.0.0"
+  },
+  "apis": [
+    {
+      "name": "SAP-OnPrem-OData",
+      "destination": "ON_PREM_SAP",
+      "pathPrefix": "/sap/opu/odata/sap/ZMM_MATERIAL_SRV",
+      "csrfProtected": false,
+      "entitySets": [
+        {
+          "entitySet": "MaterialSet",
+          "description": "Replace with a human-readable description of this entity",
+          "category": "master-data",
+          "keys": [{ "name": "Matnr", "type": "string" }],
+          "operations": {
+            "list": true,
+            "get": true,
+            "create": false,
+            "update": false,
+            "delete": false
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+	"servers": {
+		"my-mcp-server-bb3b1f3d": {
+			"url": "https://weather-mcp.cfapps.eu10-004.hana.ondemand.com/mcp",
+			"type": "http"
+		},
+		"Nortwindserver": {
+			"command": "C:\\Users\\a.padmakar.zune\\OneDrive - Accenture\\Documents\\Learn AI\\venv\\Scripts\\python.exe",
+			"args": [
+				"C:\\Users\\a.padmakar.zune\\OneDrive - Accenture\\Documents\\Learn AI\\MCP_Exploration\\MCP_Nortwind_Server\\server.py"
+			],
+			"type": "stdio"
+		},
+		"SAP_SS1_MCP": {
+			"url": "https://accenture-global-solutions-ltd--spheresight-btpenv-fivb1fc50ddc.cfapps.eu10-004.hana.ondemand.com/mcp",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}

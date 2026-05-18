@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "sap-onprem-odata-mcp": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\a.padmakar.zune\\OneDrive - Accenture\\Documents\\Learn AI\\MCP_Exploration\\odata-mcp-proxy-onprem\\node_modules\\.bin\\odata-mcp-proxy"
+      ],
+      "env": {
+        "SAP_DESTINATION_NAME": "ON_PREM_SAP",
+        "ON_PREM_SAP_BASE_URL": "http://awsast0722.enggsap.accenture.com:8000",
+        "ON_PREM_SAP_USERNAME": "QK717897",
+        "ON_PREM_SAP_PASSWORD": "Abhishek@21",
+        "MCP_TRANSPORT": "stdio"
+      }
+    }
+  }
+}

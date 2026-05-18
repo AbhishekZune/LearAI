@@ -1,0 +1,97 @@
+[
+  {
+    "product_id": "ART-001",
+    "selected_category": "WIN002-WHITE WINE",
+    "confidence": 0.8,
+    "justification": "The product description 'Chablis AOC 0.75L White Wine' and vendor category 'Wine' strongly indicate it is a white wine, hence the high confidence for WHITE WINE. The absence of alcohol percentage suggests a possibility of being alcohol-free, leading to a lower confidence for WINE ALCOHOL-FREE. SPARKLING WINE is included with minimal confidence due to the brand's association with wine varieties, although not directly indicated in the description.",
+    "top_3_suggestions": [
+      {
+        "category": "WIN002-WHITE WINE",
+        "confidence": 0.8
+      },
+      {
+        "category": "WIN009-WINE ALCOHOL-FREE",
+        "confidence": 0.15
+      },
+      {
+        "category": "WIN004-SPARKLING WINE",
+        "confidence": 0.05
+      }
+    ],
+    "created_at": "2026-04-17T08:54:48.560101"
+  },
+  {
+    "temp_article_id": "ART-001",
+    "material_description": "",
+    "producer_brand": "",
+    "merchandise_cat_1": "M010103-Milk",
+    "merchandise_cat_2": "M010102-Cream",
+    "merchandise_cat_3": "M010104-Yogurts",
+    "confidence_score_1": 0.9,
+    "confidence_score_2": 0.05,
+    "confidence_score_3": 0.05,
+    "ai_reason_1": "The product is described as 'Full-Fat Milk 1L', falls under the vendor category 'Dairy / Milk', and is provided by MilkyFarm, a dairy supplier. These attributes strongly align with the 'Milk' category. The chilled storage requirement and packaging in a carton further support this classification. Cream and Yogurts are less relevant but included due to their dairy nature.",
+    "ai_reason_2": "The product is described as 'Full-Fat Milk 1L', falls under the vendor category 'Dairy / Milk', and is provided by MilkyFarm, a dairy supplier. These attributes strongly align with the 'Milk' category. The chilled storage requirement and packaging in a carton further support this classification. Cream and Yogurts are less relevant but included due to their dairy nature.",
+    "ai_reason_3": "The product is described as 'Full-Fat Milk 1L', falls under the vendor category 'Dairy / Milk', and is provided by MilkyFarm, a dairy supplier. These attributes strongly align with the 'Milk' category. The chilled storage requirement and packaging in a carton further support this classification. Cream and Yogurts are less relevant but included due to their dairy nature.",
+    "status": "Categorization complete",
+    "categorized_date": "2026-04-20",
+    "justification": "The product is described as 'Full-Fat Milk 1L', falls under the vendor category 'Dairy / Milk', and is provided by MilkyFarm, a dairy supplier. These attributes strongly align with the 'Milk' category. The chilled storage requirement and packaging in a carton further support this classification. Cream and Yogurts are less relevant but included due to their dairy nature.",
+    "selected_category": "M010103-Milk",
+    "confidence": 0.9,
+    "top_3_suggestions": [
+      {
+        "category": "M010103-Milk",
+        "confidence": 0.9,
+        "ai_reason": "The product is described as 'Full-Fat Milk 1L', falls under the vendor category 'Dairy / Milk', and is provided by MilkyFarm, a dairy supplier. These attributes strongly align with the 'Milk' category. The chilled storage requirement and packaging in a carton further support this classification. Cream and Yogurts are less relevant but included due to their dairy nature."
+      },
+      {
+        "category": "M010102-Cream",
+        "confidence": 0.05,
+        "ai_reason": "The product is described as 'Full-Fat Milk 1L', falls under the vendor category 'Dairy / Milk', and is provided by MilkyFarm, a dairy supplier. These attributes strongly align with the 'Milk' category. The chilled storage requirement and packaging in a carton further support this classification. Cream and Yogurts are less relevant but included due to their dairy nature."
+      },
+      {
+        "category": "M010104-Yogurts",
+        "confidence": 0.05,
+        "ai_reason": "The product is described as 'Full-Fat Milk 1L', falls under the vendor category 'Dairy / Milk', and is provided by MilkyFarm, a dairy supplier. These attributes strongly align with the 'Milk' category. The chilled storage requirement and packaging in a carton further support this classification. Cream and Yogurts are less relevant but included due to their dairy nature."
+      }
+    ],
+    "created_at": "2026-04-20T09:36:34.475281"
+  },
+  {
+    "temp_article_id": "ART-007",
+    "material_description": "",
+    "producer_brand": "",
+    "merchandise_cat_1": "M010202-Wine",
+    "merchandise_cat_2": "M010201-Alcoholic Beverages",
+    "merchandise_cat_3": "M010203-Liquor",
+    "confidence_score_1": 0.7,
+    "confidence_score_2": 0.2,
+    "confidence_score_3": 0.1,
+    "ai_reason_1": "The product is a Chardonnay, which is a type of wine, as indicated by the description and vendor category. Therefore, the 'Wine' category is most appropriate. 'Alcoholic Beverages' is a broader category that includes wine, hence it is ranked second. 'Liquor' is less relevant as it typically refers to distilled spirits, not wine.",
+    "ai_reason_2": "The product is a Chardonnay, which is a type of wine, as indicated by the description and vendor category. Therefore, the 'Wine' category is most appropriate. 'Alcoholic Beverages' is a broader category that includes wine, hence it is ranked second. 'Liquor' is less relevant as it typically refers to distilled spirits, not wine.",
+    "ai_reason_3": "The product is a Chardonnay, which is a type of wine, as indicated by the description and vendor category. Therefore, the 'Wine' category is most appropriate. 'Alcoholic Beverages' is a broader category that includes wine, hence it is ranked second. 'Liquor' is less relevant as it typically refers to distilled spirits, not wine.",
+    "status": "Categorization complete",
+    "categorized_date": "2026-04-20",
+    "justification": "The product is a Chardonnay, which is a type of wine, as indicated by the description and vendor category. Therefore, the 'Wine' category is most appropriate. 'Alcoholic Beverages' is a broader category that includes wine, hence it is ranked second. 'Liquor' is less relevant as it typically refers to distilled spirits, not wine.",
+    "selected_category": "M010202-Wine",
+    "confidence": 0.7,
+    "top_3_suggestions": [
+      {
+        "category": "M010202-Wine",
+        "confidence": 0.7,
+        "ai_reason": "The product is a Chardonnay, which is a type of wine, as indicated by the description and vendor category. Therefore, the 'Wine' category is most appropriate. 'Alcoholic Beverages' is a broader category that includes wine, hence it is ranked second. 'Liquor' is less relevant as it typically refers to distilled spirits, not wine."
+      },
+      {
+        "category": "M010201-Alcoholic Beverages",
+        "confidence": 0.2,
+        "ai_reason": "The product is a Chardonnay, which is a type of wine, as indicated by the description and vendor category. Therefore, the 'Wine' category is most appropriate. 'Alcoholic Beverages' is a broader category that includes wine, hence it is ranked second. 'Liquor' is less relevant as it typically refers to distilled spirits, not wine."
+      },
+      {
+        "category": "M010203-Liquor",
+        "confidence": 0.1,
+        "ai_reason": "The product is a Chardonnay, which is a type of wine, as indicated by the description and vendor category. Therefore, the 'Wine' category is most appropriate. 'Alcoholic Beverages' is a broader category that includes wine, hence it is ranked second. 'Liquor' is less relevant as it typically refers to distilled spirits, not wine."
+      }
+    ],
+    "created_at": "2026-04-20T09:38:41.212906"
+  }
+]

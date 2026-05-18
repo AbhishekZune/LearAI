@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:www.npmjs.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(taskkill /F /IM python.exe)",
+      "Bash(python -c ' *)",
+      "Bash(PYTHONIOENCODING=utf-8 PYTHONUTF8=1 python main.py)",
+      "Read(//tmp/**)",
+      "PowerShell(Stop-Process -Force)",
+      "PowerShell(netstat -ano)",
+      "PowerShell(Invoke-RestMethod -Uri http://127.0.0.1:5000/health -Method GET)",
+      "PowerShell(Start-Process python -ArgumentList \"main.py\" -WorkingDirectory $dir -NoNewWindow)",
+      "PowerShell($dir = \"c:\\\\Users\\\\a.padmakar.zune\\\\OneDrive - Accenture\\\\Documents\\\\Learn AI\\\\Article_Categorization_BE\\\\Article Categorization\")",
+      "PowerShell(dir \"C:\\\\Users\\\\a.padmakar.zune\\\\OneDrive - Accenture\\\\Documents\\\\Learn AI\\\\Article_Categorization_BE\\\\Article Categorization\" -Recurse 2>&1 | ForEach-Object { $_.FullName })",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\a.padmakar.zune\\\\OneDrive - Accenture\\\\Documents\\\\Learn AI\\\\MCP_Exploration\\\\sap-odata-mcp\" -Recurse -File)",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(dir \"c:\\\\Users\\\\a.padmakar.zune\\\\OneDrive - Accenture\\\\Documents\\\\Learn AI\" /b)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\a.padmakar.zune\\\\OneDrive - Accenture\\\\Documents\\\\Learn AI\\\\Article_Categorization_BE\\\\Article Categorization\" -Recurse -Force)",
+      "Bash(Select-Object FullName)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\a.padmakar.zune\\\\OneDrive - Accenture\\\\Documents\\\\Learn AI\\\\WarehouseCo-pilot_BE\\\\Backend\" -Recurse -File)",
+      "Bash(Select-Object -First 50)",
+      "Bash(Format-Table Name, FullName)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\a.padmakar.zune\\\\OneDrive - Accenture\\\\Documents\\\\Learn AI\\\\Article_Categorization_BE\\\\Article Categorization\" -Recurse -Force | Select-Object FullName | ForEach-Object { $_.FullName })"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\a.padmakar.zune\\.claude\\plans"
+    ]
+  }
+}

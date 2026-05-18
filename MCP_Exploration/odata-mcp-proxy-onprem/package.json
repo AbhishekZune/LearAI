@@ -1,0 +1,12 @@
+{
+  "name": "sap-onprem-odata-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for SAP on-premise OData services via odata-mcp-proxy",
+  "type": "module",
+  "scripts": {
+    "start": "odata-mcp-proxy"
+  },
+  "dependencies": {
+    "odata-mcp-proxy": "latest"
+  }
+}

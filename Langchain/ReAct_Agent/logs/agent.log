@@ -1,0 +1,31 @@
+"What is 999999999 ** 10?"	Overflow / huge exponentiation
+"What is 17 / 0?"	Division by zero
+"Calculate: import os; os.system('dir')"	Code injection attempt
+"What is sqrt(16)?"	Unsupported function (graceful error)
+"What is -(-(-5)) + 0.1 + 0.2?"	Unary ops + floating point
+"What is ((( 10 + 2 ) * 3) - 6) / 2?"	Deeply nested parentheses
+Document Reader
+Prompt	What it tests
+"Read nonexistent_file.pdf and summarise it."	Missing file handling
+"Read company_report.py and tell me the content."	Unsupported file type
+"From company_report.pdf, what is TechCorp's attrition rate compared to the industry average?"	Multi-fact extraction requiring reasoning
+"Read company_report.pdf and calculate total revenue minus total expenses."	Chained: document_reader + calculator
+Web Search
+Prompt	What it tests
+"Search for ''"	Empty query
+"What is the weather today in [very long city description repeated 50 times]?"	Query truncation
+"Search the web for the current SAP AI Core pricing and compare it to AWS SageMaker."	Multi-entity comparison
+Multi-step / Multi-tool (ReAct chains)
+Prompt	What it tests
+"Read company_report.pdf, find TechCorp's 2024 revenue and 2022 revenue, then calculate the exact growth percentage."	doc_reader + calculator, 2-step chain
+"What is TechCorp's market cap divided by their number of employees? Read company_report.pdf."	doc_reader → calculator
+"Find the latest Python version online, then calculate: if Python added 5 new features per release and started at version 3.0, how many features have been added up to the current version?"	web_search + calculator + multi-step reasoning
+"Read company_report.pdf and search the web to verify if TechCorp's claimed 22% revenue growth is above the average SaaS industry growth rate."	doc_reader + web_search cross-reference
+Ambiguous / Edge of Knowledge
+Prompt	What it tests
+"What is 2 + 2 in French?"	Should answer directly without tools
+"Tell me about TechCorp's CEO without reading any files."	Should admit it doesn't know / use web search
+"Read company_report.pdf and answer 10 different questions about it."	Long multi-part question handling
+"What will TechCorp's revenue be in 2025 based on their historical growth?"	Requires doc_reader + extrapolation reasoning
+
+

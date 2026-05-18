@@ -1,0 +1,83 @@
+tensorflow 
+pandas
+numpy 
+dotenv
+scikit-learn
+tensorboard
+matplotlib
+streamlit
+keras
+nltk
+langchain
+python-dotenv
+langchain_community
+pypdf 
+bs4 
+arxiv 
+PyMuPDF
+wikipedia
+langchain-text-splitters 
+transformers
+sentence_transformers 
+chromadb 
+langchain_huggingface 
+faiss-cpu 
+langchain_chroma 
+hf_xet
+beautifulsoup4 
+groq 
+langchain_groq 
+#gen Ai 
+dependencies 
+generative-ai-hub-sdk 
+python-dotenv 
+boto3 # for Amazon Native Implementation 
+langchain # for LangChain Implementation 
+langchain_aws # for LangChain Implementation
+langchain-openai # for LangChain Implementatio
+langchain-google-vertexai # for LangChain Implementation 
+langchain_community # for LangChain Implementation 
+sap-ai-sdk-core 
+google-cloud-aiplatform 
+fastapi 
+uvicorn 
+langserve 
+sse_starlette
+# mcp
+# mcp[cli]
+lxml
+
+
+###OTB
+Flask==2.3.3
+werkzeug==2.3.7
+Flask-Cors
+flask-cors
+PyMySQL
+generative-ai-hub-sdk
+ai-core-sdk
+sap-ai-sdk-gen[all]
+cfenv
+hdbcli
+hana-ml
+google-cloud-aiplatform
+langgraph
+python-dotenv
+SQLAlchemy
+sqlalchemy-hana
+pyPDF2
+python-docx
+unstructured
+openpyxl
+networkx
+pytesseract
+opencv-python-headless
+pdf2image
+pdfplumber
+typing
+flask[async]
+aioboto3
+numpy
+faiss-cpu
+markdown
+langchain-classic

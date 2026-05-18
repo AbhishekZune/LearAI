@@ -1,0 +1,25 @@
+{
+    "command": "uv",
+    "args": [
+        "run",
+        "--with",
+        "mcp",
+        "mcp",
+        "run",
+        ".\\weather.py"
+    ],
+    "env": {
+        "APPDATA": "C:\\Users\\a.padmakar.zune\\AppData\\Roaming",
+        "HOMEDRIVE": "C:",
+        "HOMEPATH": "\\Users\\a.padmakar.zune",
+        "LOCALAPPDATA": "C:\\Users\\a.padmakar.zune\\AppData\\Local",
+        "PATH": "C:\\Users\\a.padmakar.zune\\AppData\\Local\\npm-cache\\_npx\\5a9d879542beca3a\\node_modules\\.bin;C:\\Users\\a.padmakar.zune\\OneDrive - Accenture\\Documents\\Learn AI\\MCP_Exploration\\MCP-Server\\node_modules\\.bin;C:\\Users\\a.padmakar.zune\\OneDrive - Accenture\\Documents\\Learn AI\\MCP_Exploration\\node_modules\\.bin;C:\\Users\\a.padmakar.zune\\OneDrive - Accenture\\Documents\\Learn AI\\node_modules\\.bin;C:\\Users\\a.padmakar.zune\\OneDrive - Accenture\\Documents\\node_modules\\.bin;C:\\Users\\a.padmakar.zune\\OneDrive - Accenture\\node_modules\\.bin;C:\\Users\\a.padmakar.zune\\node_modules\\.bin;C:\\Users\\node_modules\\.bin;C:\\node_modules\\.bin;C:\\Program Files\\nodejs\\node_modules\\npm\\node_modules\\@npmcli\\run-script\\lib\\node-gyp-bin;C:\\Users\\a.padmakar.zune\\OneDrive - Accenture\\Documents\\Learn AI\\MCP_Exploration\\MCP-Server\\.venv\\Scripts;c:\\Users\\a.padmakar.zune\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand;c:\\Users\\a.padmakar.zune\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli;C:\\windows\\system32;C:\\windows;C:\\windows\\System32\\Wbem;C:\\windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\windows\\System32\\OpenSSH\\C:\\Users\\shreyas.waghmare\\AppData\\SDelete;C:\\Program Files\\Git\\cmd;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Common Files\\Pulse Secure\\VC142.CRT\\X64\\;C:\\Program Files (x86)\\Common Files\\Pulse Secure\\VC142.CRT\\X86\\;C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\;C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\;C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\;C:\\Program Files\\nodejs\\;C:\\Users\\a.padmakar.zune\\.local\\bin;c:\\Users\\a.padmakar.zune\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand;c:\\Users\\a.padmakar.zune\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli;C:\\windows\\system32;C:\\windows;C:\\windows\\System32\\Wbem;C:\\windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\windows\\System32\\OpenSSH\\C:\\Users\\shreyas.waghmare\\AppData\\SDelete;C:\\Program Files\\Git\\cmd;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Common Files\\Pulse Secure\\VC142.CRT\\X64\\;C:\\Program Files (x86)\\Common Files\\Pulse Secure\\VC142.CRT\\X86\\;C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\;C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\;C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\;C:\\Program Files\\nodejs\\;C:\\Users\\a.padmakar.zune\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\;C:\\Users\\a.padmakar.zune\\AppData\\Local\\Programs\\Python\\Python311\\;C:\\Users\\a.padmakar.zune\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\;C:\\Users\\a.padmakar.zune\\AppData\\Loca;c:\\Users\\a.padmakar.zune\\.vscode\\extensions\\ms-python.debugpy-2025.16.0-win32-x64\\bundled\\scripts\\noConfigScripts",
+        "PROCESSOR_ARCHITECTURE": "AMD64",
+        "SYSTEMDRIVE": "C:",
+        "SYSTEMROOT": "C:\\windows",
+        "TEMP": "C:\\Users\\APADMA~1.ZUN\\AppData\\Local\\Temp",
+        "USERNAME": "a.padmakar.zune",
+        "USERPROFILE": "C:\\Users\\a.padmakar.zune",
+        "PROGRAMFILES": "C:\\Program Files"
+    }
+}

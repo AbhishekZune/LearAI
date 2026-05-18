@@ -1,0 +1,21 @@
+---
+applications:
+  - name: sap-onprem-odata-mcp
+    memory: 256M
+    instances: 1
+    buildpacks:
+      - nodejs_buildpack
+    command: node node_modules/.bin/odata-mcp-proxy
+    health-check-type: http
+    health-check-http-endpoint: /health
+    services:
+      # ▼ REPLACE: your Destination Service instance name from CF space
+      - YOUR_DESTINATION_SERVICE_INSTANCE
+      # ▼ REPLACE: your Connectivity Service instance name from CF space
+      - YOUR_CONNECTIVITY_SERVICE_INSTANCE
+    env:
+      # ▼ REPLACE: destination name exactly as defined in BTP Cockpit
+      SAP_DESTINATION_NAME: YOUR_BTP_DESTINATION_NAME
+      MCP_TRANSPORT: http
+      PORT: 4004
+      LOG_LEVEL: info
